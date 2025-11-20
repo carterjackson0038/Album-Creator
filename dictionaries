@@ -1,0 +1,28 @@
+import spotipy
+from spotipy.oauth2 import SpotifyOAuth
+
+def main():
+
+    Rap_dict = {
+        "Genre Rap":{
+        "Mood Calm":{
+            "Artist": "Drake",
+            "Song": "Passionfruit"
+        },
+        "Mood Hyped":{
+            "Artist": "Lil Wayne",
+            "Song": "Uproar"
+        },
+        "Mood Sad":{
+            "Artist": "XXXTentacion",
+            "Song": "Jocelyn Flores"
+        },
+        "Mood Happy":{
+            "Artist": "",
+            "Song": ""
+
+        
+            }
+        },
+
+     }
