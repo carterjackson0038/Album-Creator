@@ -18,11 +18,32 @@ def main():
             "Song": "Jocelyn Flores"
         },
         "Mood Happy":{
-            "Artist": "",
-            "Song": ""
+            "Artist": "Kanye West",
+            "Song": "Flashing Lights"
 
         
             }
         },
 
      }
+    
+    Spanish_dict = {
+        "Genre Spanish":{
+        "Mood Calm":{
+            "Artist": "Rauw Alejandro",
+            "Song": "Desenfocao"
+        },
+        "Mood Hyped":{
+            "Artist": "Bad Bunny",
+            "Song": "La Mudanza"
+        },
+        "Mood Sad":{
+            "Artist": "J Balvin",
+            "Song": "La Cancion"
+        },
+        "Mood Happy":{
+            "Artist": "Bad Bunny",
+            "Song": "Baile Inolvidable"
+        }
+        },
+    }
